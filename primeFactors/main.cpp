@@ -38,16 +38,13 @@ vector<int> factors(int n)
 
 
 int main() {
-    cout << "\n0: ";
-    vector<int> f1 = factors(0);
-    for (int x : f1) cout << x << " ";
-    cout << "\n1: ";
-    vector<int> f2 = factors(1);
-    for (int x : f2) cout << x << " ";
-    cout << "\n9: ";
-    vector<int> f3 = factors(9);
-    for (int x : f3) cout << x << " ";
-    cout << "\n10: ";
-    vector<int> f4 = factors(10);
-    for (int x : f4) cout << x << " ";
+
+    vector <int> tester = {0, 1, 9, 10, 17, 35, 100};
+    for (int i = 0; i < tester.size(); i ++)
+    {
+        cout << "\n" << tester[i] << ": ";
+        vector <int> t = factors(tester[i]);
+        for (int x : t) cout << x << " ";
+        
+    }
 }
